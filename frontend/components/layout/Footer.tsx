@@ -18,6 +18,7 @@ const footerText = {
     followUs: "Follow Us",
     rights: "All Rights Reserved.",
     privacy: "Privacy Policy",
+    messagingTerms: "Messaging Terms",
     credits: "Image Credits",
     bodyShopTitle: "Body Shop",
     bodyShopSub: "Collision repair, dent removal and factory-quality paint matching.",
@@ -38,6 +39,7 @@ const footerText = {
     followUs: "Síguenos",
     rights: "Todos los derechos reservados.",
     privacy: "Política de Privacidad",
+    messagingTerms: "Términos de mensajería",
     credits: "Créditos de Imágenes",
     bodyShopTitle: "Taller de Carrocería",
     bodyShopSub: "Latonería, eliminación de abolladuras y pintura de calidad de fábrica.",
@@ -151,8 +153,9 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="footerBottom">
         <div className="container footerBottomInner">
-          <div className="footerBottomLinks">
+          <div className="footerBottomLinks" style={{ flexWrap: "wrap" }}>
             <a href="/privacy-policy">{t.privacy}</a>
+            <a href="/terms-of-service">{t.messagingTerms}</a>
             <a href="#">{t.credits}</a>
           </div>
           <p className="footerBottomCopy">© 2026 Safe Car. {t.rights}</p>
