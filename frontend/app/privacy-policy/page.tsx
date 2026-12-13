@@ -1,3 +1,5 @@
+import { site } from "@/lib/content";
+
 export default function PrivacyPolicyPage() {
   return (
     <main style={{ maxWidth: 800, margin: "0 auto", padding: "60px 20px", lineHeight: 1.8, color: "var(--fg)" }}>
@@ -30,7 +32,7 @@ export default function PrivacyPolicyPage() {
         Safe Car Automotive<br />
         706 N Cicero Ave, Chicago, IL 60644<br />
         Email: safecarautomotive@gmail.com<br />
-        Phone: +1 (872) 361-1607
+        Phone: {site.phone}
       </p>
     </main>
   );

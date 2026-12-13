@@ -43,8 +43,8 @@ const contactInfo = [
           stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    label: "+1 (872) 354-5706",
-    href: "tel:+18723545706",
+    label: site.phone,
+    href: site.phoneHref,
   },
   {
     icon: (

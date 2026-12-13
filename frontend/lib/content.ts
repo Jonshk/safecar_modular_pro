@@ -1,6 +1,6 @@
 export const site = {
-  phone: "+1 (872) 354-5706",
-  phoneHref: "tel:+18723545706",
+  phone: "+1 (254) 206-3108",
+  phoneHref: "tel:+12542063108",
   address: "706 N Cicero Ave, Chicago, IL 60644",
   hours: "Mon - Fri 7:30 AM - 5:30 PM",
   apiBase: process.env.NEXT_PUBLIC_API_BASE || "https://safecar-backend.fly.dev",

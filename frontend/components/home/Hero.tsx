@@ -1,5 +1,6 @@
 "use client";
 
+import { site } from "@/lib/content";
 import { useLang } from "@/context/LangContext";
 import { useState, useEffect } from "react";
 
@@ -109,7 +110,7 @@ export default function Hero() {
               </div>
               <div className="heroActions">
                 <a href="/contact" className="heroPrimary">{t.cta}</a>
-                <a href="tel:+13128509417" className="heroSecondary">
+                <a href={site.phoneHref} className="heroSecondary">
                   <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                     <path d="M3 1.5h3l1.5 3.5-1.75 1.25S6.9 8.9 9.75 11.25L11 9.5l3.5 1.5v3C14.5 14 12 15.5 8 11.5 4 7.5 2 5 1.5 3L3 1.5z" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round"/>
                   </svg>
@@ -130,7 +131,7 @@ export default function Hero() {
               </div>
               <div style={{ display:"flex", gap:"12px", alignItems:"center", flexWrap:"wrap" }}>
                 <a href={promoT.href} className="heroPrimary">{promoT.btn}</a>
-                <a href="tel:+13128509417" className="heroSecondary">
+                <a href={site.phoneHref} className="heroSecondary">
                   <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                     <path d="M3 1.5h3l1.5 3.5-1.75 1.25S6.9 8.9 9.75 11.25L11 9.5l3.5 1.5v3C14.5 14 12 15.5 8 11.5 4 7.5 2 5 1.5 3L3 1.5z" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round"/>
                   </svg>
