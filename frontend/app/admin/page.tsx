@@ -98,6 +98,11 @@ function Sidebar({ active, onSelect, onLogout }: {
             <span>{s.label}</span>
           </button>
         ))}
+        <a className="adminNavBtn" href="https://safecar.site/?modulo=facturacion"
+          referrerPolicy="no-referrer" style={{ textDecoration: "none" }}>
+          <span aria-hidden="true" style={{ fontSize: "1.1rem" }}>🧾</span>
+          <span>Facturación</span>
+        </a>
       </nav>
       <button className="adminLogoutBtn" onClick={onLogout}>← Log out</button>
     </aside>
